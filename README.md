@@ -1,10 +1,10 @@
- <div align="center">
+<div align="center">
 
 # 🏁 DAYTONA USA 2: POWER EDITION
 
 ### The Arcade Legend Returns
 
-**Daytona USA 2: Power Edition — PC • Xbox Series X**
+**Daytona USA 2: Power Edition — PC • Xbox 360 • Xbox Series X**
 
 *The race continues.*
 
@@ -52,7 +52,7 @@ The aim is to preserve the original gameplay and arcade experience while taking 
 |:---|:---|
 | Windows PC | ✅ Supported |
 | Xbox Series X | ✅ Supported |
-| Xbox 360 | 🚧 Coming Soon |
+| Xbox 360 | ✅ Supported |
 
 ---
 
@@ -113,9 +113,20 @@ Daytona USA 2/
 
 ### 🎮 Xbox 360
 
-**Coming Soon.**
+1. Extract the Daytona USA 2 archive to your preferred directory.
+2. Place `dayto2pe.zip` alongside `default.xex`.
+3. Place the optional `daytona2.zip` and `scud.zip` alongside `default.xex`.
+4. Launch `default.xex`.
 
-The Xbox 360 version is currently in development. Installation instructions will be added when it becomes available.
+**Example directory structure:**
+
+```text
+Daytona USA 2/
+├── default.xex
+├── dayto2pe.zip
+├── daytona2.zip       (Optional)
+└── scud.zip           (Optional)
+```
 
 ---
 
@@ -125,8 +136,7 @@ This software currently targets the following platforms:
 
 - Windows PC
 - Xbox Series X
-
-Xbox 360 support is planned for a future release.
+- Xbox 360
 
 It may run on other hardware, but these configurations are **untested and unsupported**.
 
